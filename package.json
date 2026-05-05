@@ -1,0 +1,12 @@
+{
+  "name": "onyx-website-monorepo",
+  "private": true,
+  "workspaces": ["server", "client", "admin"],
+  "scripts": {
+    "dev": "concurrently -n server,client,admin -c blue,green,magenta \"npm run dev -w onyx-website-api\" \"npm run dev -w onyx-website-client\" \"npm run dev -w onyx-website-admin\"",
+    "build": "npm run build -w onyx-website-client && npm run build -w onyx-website-admin"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

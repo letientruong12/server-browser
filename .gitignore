@@ -1,0 +1,6 @@
+onyx-web.db
+onyx-web.db-shm
+onyx-web.db-wal
+.env
+node_modules
+dist
